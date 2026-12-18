@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solstice Ledger — an open-hand card duel</title>
+<meta name="description" content="Solstice Ledger: an original open-hand card game. Both hands face-up, three season lanes, one lantern heart each.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<main id="table" aria-label="Solstice Ledger game table">
+  <header id="topbar">
+    <div class="brand">
+      <span class="brand-glyph" aria-hidden="true">☀</span>
+      <div>
+        <h1>Solstice Ledger</h1>
+        <p>an open-hand card duel</p>
+      </div>
+    </div>
+    <div id="round-banner" aria-live="polite">Round 1</div>
+    <nav class="top-actions">
+      <button id="help-btn" type="button">How to play <kbd>H</kbd></button>
+      <button id="sound-btn" type="button">Sound on <kbd>M</kbd></button>
+      <button id="menu-btn" type="button">Wardens</button>
+    </nav>
+  </header>
+
+  <section id="rival-strip" aria-label="Rival">
+    <div class="portrait" id="rival-portrait" aria-hidden="true">☾</div>
+    <div class="who">
+      <strong id="rival-name">Mira of the Low Tide</strong>
+      <span id="rival-title">Keeper of the Harbour Ledger</span>
+      <div class="heart-row">
+        <span class="heart" id="rival-heart">♥ 25</span>
+        <span class="heart-bar"><i id="rival-heart-fill"></i></span>
+        <span class="deck-count" id="rival-deck">deck 20</span>
+      </div>
+    </div>
+    <div id="rival-hand" class="hand rival-hand" aria-label="Rival hand, face-up"></div>
+    <div class="candles rival-candles" id="rival-candles" aria-label="Rival candles"></div>
+  </section>
+
+  <section id="lanes" aria-label="Three season lanes"></section>
+
+  <section id="player-strip" aria-label="You">
+    <div class="who you-who">
+      <strong>You, the Challenger</strong>
+      <span id="turn-hint">Pick a card, then a lane.</span>
+      <div class="heart-row">
+        <span class="heart" id="your-heart">♥ 24</span>
+        <span class="heart-bar"><i id="your-heart-fill"></i></span>
+        <span class="deck-count" id="your-deck">deck 20</span>
+      </div>
+      <div class="candles" id="your-candles" aria-label="Your candles"></div>
+    </div>
+    <div id="your-hand" class="hand your-hand" aria-label="Your hand"></div>
+    <div id="side-panel">
+      <button id="end-turn" type="button">End turn — clash! <kbd>Enter</kbd></button>
+      <ol id="log" aria-label="Match log"></ol>
+    </div>
+  </section>
+</main>
+
+<div id="overlay" hidden>
+  <div id="overlay-card" role="dialog" aria-modal="true" aria-labelledby="overlay-title">
+    <div id="overlay-body"></div>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<p id="status" role="status" aria-live="polite"></p>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
