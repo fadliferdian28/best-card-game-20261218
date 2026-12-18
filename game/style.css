@@ -225,3 +225,33 @@ button:disabled { opacity: 0.45; cursor: default; }
   #side-panel { width: 220px; }
   .your-hand .card { width: 118px; }
 }
+
+/* Compact table for 1280x800-class windows (and the screenshot size). */
+@media (max-width: 1340px), (max-height: 860px) {
+  #table { grid-template-rows: 52px 124px 1fr 202px; padding: 6px 10px 8px; }
+  .brand h1 { font-size: 22px; }
+  .brand-glyph { font-size: 30px; }
+  #round-banner { font-size: 15px; padding: 5px 16px; }
+  .top-actions button { padding: 5px 9px; font-size: 13px; }
+  .portrait { width: 64px; font-size: 38px; }
+  .who { min-width: 178px; }
+  .who strong { font-size: 15.5px; }
+  .heart { font-size: 18px !important; }
+  .heart-bar { width: 78px; }
+  .rival-hand .card { width: 84px; height: 110px; }
+  .lane .card, .lane .empty-slot { width: 96px; height: 132px; }
+  .lane .card .art { height: 21px; font-size: 17px; }
+  .lane .card .name { font-size: 11px; min-height: 23px; }
+  .lane .card .rules { font-size: 9px; line-height: 1.18; }
+  .lane-banner .lane-name { font-size: 13px; }
+  .lane-score { font-size: 16px; min-width: 70px; }
+  .your-hand .card { width: 122px; height: 178px; }
+  .your-hand .card .art { height: 34px; font-size: 26px; }
+  .your-hand .card .name { font-size: 13px; min-height: 24px; }
+  .your-hand .card .rules { font-size: 10.5px; }
+  .your-hand .card .flavour { font-size: 9.5px; }
+  #side-panel { width: 238px; }
+  #end-turn { font-size: 15px; padding: 9px; }
+  #log { font-size: 11.5px; }
+  .hand { gap: 7px; }
+}
